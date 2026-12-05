@@ -55,6 +55,31 @@ export default async function ServicePage({ params }: PageProps<"/expertise/[slu
         </Container>
       </section>
 
+      {s.tracks ? (
+        <section className="bg-mist">
+          <Container className="py-24 sm:py-28">
+            <Eyebrow>Who we work with</Eyebrow>
+            <H2>Three ways we apply strengths.</H2>
+            <div className="mt-14 flex flex-wrap gap-6">
+              {s.tracks.map((t, i) => (
+                <div key={t.title} id={t.title.toLowerCase().replace(/[^a-z]+/g, "-")} className="flex min-w-0 flex-[1_1_320px] scroll-mt-28 flex-col rounded-[2px] border border-rule bg-white p-9">
+                  <span className="font-serif text-[22px] text-signal" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
+                  <h3 className="mt-3 font-serif text-[28px] leading-[1.2]">{t.title}</h3>
+                  <p className="mt-2 text-sm font-semibold text-steel">{t.audience}</p>
+                  <p className="mt-4 text-base text-ink-soft">{t.text}</p>
+                  <ul className="mt-6 border-b border-rule">
+                    {t.points.map((p) => (
+                      <li key={p} className="border-t border-rule py-3 text-[15px]">{p}</li>
+                    ))}
+                  </ul>
+                  <div className="mt-8"><TextLink href={`/contact?topic=${t.topic}`}>Discuss {t.title.toLowerCase()}</TextLink></div>
+                </div>
+              ))}
+            </div>
+          </Container>
+        </section>
+      ) : null}
+
       <section className="on-dark bg-navy text-white">
         <Container className="py-24 sm:py-28">
           <Eyebrow tone="dark">Our approach</Eyebrow>

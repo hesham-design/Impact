@@ -50,6 +50,7 @@ export const enquiryTopics = [
   { value: "market-entry", label: "Saudi Arabia / GCC market entry" },
   { value: "strategy-execution", label: "Strategy and execution" },
   { value: "leadership-culture", label: "Leadership, culture and performance" },
+  { value: "strengths", label: "Strengths-based coaching, culture or education" },
   { value: "other", label: "Something else" },
 ] as const;
 

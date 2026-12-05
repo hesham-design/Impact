@@ -100,7 +100,7 @@ export default function HomePage() {
       <section className="bg-mist">
         <Container className="py-24 sm:py-32">
           <div className="mb-14 flex flex-wrap items-end justify-between gap-6">
-            <SectionHeading eyebrow="Our expertise" title="Five areas where leadership decisions carry the most weight." />
+            <SectionHeading eyebrow="Our expertise" title="Where leadership decisions carry the most weight." />
             <TextLink href="/expertise">All expertise</TextLink>
           </div>
           <div className="flex flex-wrap gap-6">

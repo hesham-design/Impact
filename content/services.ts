@@ -14,6 +14,8 @@ export interface Service {
   approach: { title: string; text: string }[];
   offerings: { title: string; text: string }[];
   callout?: { title: string; text: string };
+  /** Optional audience tracks, shown as a three-column section after the challenges. */
+  tracks?: { title: string; audience: string; text: string; points: string[]; topic: string }[];
   deliverables: string[];
   outcomes: string[];
   models: ModelId[];
@@ -279,7 +281,7 @@ export const services: Service[] = [
       { title: "Culture transformation", text: "Defining and embedding the culture the strategy requires." },
       { title: "Employee engagement", text: "Measuring engagement and acting on what drives it." },
       { title: "Leadership effectiveness", text: "Strengthening how leaders set direction, decide and develop others." },
-      { title: "Strengths-based development", text: "Helping individuals and teams perform by building on their natural talents." },
+      { title: "Strengths-based development", text: "Helping individuals and teams perform by building on their natural talents. See Strengths-Based Coaching & Culture." },
       { title: "Change management", text: "Structured support so people adopt change rather than endure it." },
       { title: "Organisational accountability", text: "Clear expectations and consequences, applied consistently." },
     ],
@@ -298,6 +300,99 @@ export const services: Service[] = [
     ],
     models: ["retainer", "project"],
     cta: { label: "Discuss leadership and culture", topic: "leadership-culture" },
+  },
+  {
+    slug: "strengths-based-coaching-culture",
+    title: "Strengths-Based Coaching & Culture",
+    summary:
+      "Executive strengths coaching, strengths-based organisational culture, and strengths programmes for universities and schools.",
+    seo: {
+      title: "Strengths-Based Coaching & Culture, GCC",
+      description:
+        "Strengths-based executive coaching, leadership team development, strengths-based culture and campus strengths programmes for organisations and educational institutions in Bahrain, Saudi Arabia and Egypt.",
+    },
+    headline: "Build performance on what your people do best.",
+    intro:
+      "People and teams perform at their best when they understand and use their natural talents. We help executives, organisations and educational institutions identify those strengths and apply them deliberately: in how leaders lead, how teams work together and how students prepare for their futures.",
+    challenges: [
+      "Leaders spend more energy fixing weaknesses than building on what already works.",
+      "Executive teams are strong individually but do not yet perform as a team.",
+      "Development programmes are generic, so little of what is learned is applied on the job.",
+      "Managers lack a shared language for conversations about performance and potential.",
+      "Students graduate with qualifications but limited insight into where they will thrive.",
+    ],
+    tracks: [
+      {
+        title: "Executive Strengths Coaching",
+        audience: "CEOs, executives and leadership teams",
+        text: "One-to-one and team coaching that helps senior leaders understand how they lead best, and how to complement one another.",
+        points: [
+          "Individual strengths discovery and in-depth debrief",
+          "Executive coaching linked to business priorities",
+          "Leadership team strengths mapping and partnership",
+          "Support through role transitions and new appointments",
+        ],
+        topic: "strengths",
+      },
+      {
+        title: "Strengths-Based Culture",
+        audience: "Organisations and their managers",
+        text: "Embedding a strengths-based approach in how the organisation manages, develops and engages its people.",
+        points: [
+          "Team strengths mapping and team effectiveness sessions",
+          "Manager capability in strengths-based conversations",
+          "Strengths built into performance, onboarding and talent processes",
+          "Engagement measurement and action planning",
+        ],
+        topic: "strengths",
+      },
+      {
+        title: "Strengths-Based Education",
+        audience: "Universities, colleges and schools",
+        text: "Helping educational institutions use strengths to support student success, wellbeing and career readiness.",
+        points: [
+          "Student strengths discovery programmes",
+          "Capability building for faculty, advisors and career services",
+          "Strengths-based career readiness and transition support",
+          "Strengths-based leadership for institutional teams",
+        ],
+        topic: "strengths",
+      },
+    ],
+    approach: [
+      { title: "Discover", text: "Identify the natural talents of individuals and teams through a structured strengths assessment." },
+      { title: "Understand", text: "Debrief results in depth, so people see how their strengths show up in their work and relationships." },
+      { title: "Apply", text: "Connect strengths to real goals: leadership priorities, team performance, or study and career choices." },
+      { title: "Embed", text: "Build strengths into everyday practices so the approach lasts beyond a single workshop." },
+    ],
+    offerings: [
+      { title: "Executive strengths coaching", text: "Confidential one-to-one coaching for senior leaders." },
+      { title: "Leadership team strengths sessions", text: "Facilitated work that helps executives understand and complement one another." },
+      { title: "Team strengths mapping", text: "A clear view of a team's collective talents, gaps and partnership opportunities." },
+      { title: "Strengths-based manager development", text: "Equipping managers to coach their people using a shared strengths language." },
+      { title: "Strengths-based culture design", text: "Embedding strengths in performance, onboarding and talent practices." },
+      { title: "Student strengths programmes", text: "Strengths discovery and application for students, at scale or in cohorts." },
+      { title: "Faculty and advisor capability", text: "Preparing educators and advisors to support students through a strengths lens." },
+      { title: "Career readiness programmes", text: "Helping students connect their strengths to study, work and career decisions." },
+    ],
+    deliverables: [
+      "Individual strengths reports and coaching debriefs",
+      "Team strengths maps",
+      "Leadership team charter built around complementary strengths",
+      "Manager toolkit for strengths-based conversations",
+      "Programme design for student strengths initiatives",
+      "Impact review against agreed objectives",
+    ],
+    outcomes: [
+      "Leaders who know how they lead best, and lead more deliberately",
+      "Teams that understand and rely on each other's strengths",
+      "A shared, positive language for performance and development",
+      "Students who make better-informed choices about their futures",
+    ],
+    models: ["retainer", "project"],
+    scopeNote:
+      "Strengths coaching and education programmes are developmental, not clinical or psychological services. Where a third-party assessment is used, its terms and trademarks belong to its owner.",
+    cta: { label: "Discuss a strengths programme", topic: "strengths" },
   },
 ];
 
