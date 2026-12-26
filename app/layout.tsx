@@ -6,6 +6,7 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { ConsentAndAnalytics } from "@/components/cookie-consent";
 import { JsonLd } from "@/components/json-ld";
+import { Analytics } from "@vercel/analytics/next";
 
 // Fonts are self-hosted from @fontsource (no requests to Google at runtime).
 const newsreader = localFont({
@@ -68,6 +69,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteFooter />
         <ConsentAndAnalytics />
         <JsonLd data={organisationLd} />
+        <Analytics />
       </body>
     </html>
   );
